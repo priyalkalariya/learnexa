@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "916901896550",
+    "project_id": "learnexa-4d174",
+    "storage_bucket": "learnexa-4d174.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:916901896550:android:5a013e751464d15999e8a7",
+        "android_client_info": {
+          "package_name": "com.example.learnexa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDobOWcbVgBCkZyO6gMsnjBMXT45tyo8Hc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
